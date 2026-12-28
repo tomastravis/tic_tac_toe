@@ -1,3 +1,5 @@
+> **Note:** completed coursework, no longer maintained. Kept for reference.
+
 # Tic-Tac-Toe Project
 
 ## Summary
@@ -18,7 +20,7 @@ This project is part of the coursework for the "Introduction to Programming in P
 
 ## Usage
 
-1. Clone the repository to your local machine: `git clone https://github.com/tomastravis/tic-tac-toe-project.git`
+1. Clone the repository to your local machine: `git clone https://github.com/tomastravis/tic_tac_toe.git`
 
 2. Navigate to the project directory: `cd tic_tac_toe`
 
